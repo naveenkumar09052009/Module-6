@@ -25,7 +25,28 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+~~~
+class A:
+    def __init__(self, a):
+        self.a = a
+
+    def __lt__(self, o):
+        if self.a < o.a:
+            return "ob1 is less than ob2"
+        else:
+            return "ob2 is less than ob1"
+
+
+if __name__ == "__main__":
+    ob1 = A(2)
+    ob2 = A(3)
+
+    print(ob1 < ob2)
+~~~
 
 ## Output
 
+<img width="251" height="52" alt="Screenshot 2026-12-18 215451" src="https://github.com/user-attachments/assets/01c4d491-0a5f-4980-bedf-773e6cb8ee43" />
+
 ## Result
+Thus the given program completed successfully.
